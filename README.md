@@ -1,0 +1,65 @@
+# Lume: A Lamparina Perdida
+
+Jogo de plataforma 2D estilo Super Mario World, com cores e arte próprias.
+Um jogo de **Fabrício** — **FSV Studio**.
+
+![Menu do jogo](https://raw.githubusercontent.com/fsv95/lume-a-lamparina-perdida/main/lume-pc-menu.png)
+
+## O jogo
+
+- **20 fases** em 5 mundos: Campo Verde, Mundo das Estações, Céu Estrelado e mais
+- **3 personagens jogáveis**: Buster (raposa de macacão), Tito (camaleão de boné e capa) e Toby (lontra-texugo)
+- Começa **pequeno e cresce** ao comer fruta, igual ao Mario
+- **Fruta dourada secreta** transforma o herói no **Pino**, que plana, nada melhor e come inimigos pequenos
+- Canos coloridos com **salinhas secretas** e cano preto super secreto
+- Itens para **pegar e tacar nos vilões**: casco, bomba, pedra e estrela bumerangue
+- Chefões com barra de vida, clima mudando na fase (chuva, vento, entardecer) e fundos dinâmicos
+- Frutinha azul escondida em cada fase, checkpoint de lamparina e progresso salvo
+
+## Como baixar
+
+Na página de **Releases**:
+
+- **Android**: `LumePlataforma-1.0.28.apk`
+- **Windows (instalador)**: `LumePlataforma-1.0.28-Setup.exe` — instala com atalho na área de trabalho e no menu Iniciar
+- **Windows (portátil)**: `LumePlataforma-1.0.28-PC.zip` — extraia e abra o `Lume.exe`
+
+> O instalador não tem assinatura digital, então o Windows SmartScreen pode avisar na primeira abertura: clique em "Mais informações" e depois "Executar assim mesmo".
+
+## Controles
+
+### Celular
+Botões na tela: mover, correr, pular (toque de novo no ar para pulo duplo), atacar, esquiva e cano.
+Tamanho, transparência e tema dos botões são ajustáveis nas Configurações.
+
+### Computador
+- **Setas ou A/D** — andar
+- **Espaço, W ou seta para cima** — pular (de novo no ar: pulo duplo)
+- **Shift ou X** — correr
+- **J ou C** — atacar / pegar e tacar item
+- **K ou V** — esquiva
+- **Seta para baixo ou S** — entrar no cano / agachar
+- **Esc** — pausa
+- **F11** — tela cheia / janela
+- **Controle (gamepad)** também funciona: analógico ou direcional, A pula, X ataca, B esquiva, Y corre, Start pausa
+- Mouse nos menus
+
+## Personagens
+
+- **Buster** — raposinha laranja de lenço vermelho e macacão azul; ataque de rabada e capa amarela
+- **Tito** — camaleão azul de boné vermelho e capa amarela; linguada longa e estrela do boné
+- **Toby** — lontra-texugo marrom de lenço laranja; redemoinho de água do cantil
+- **Pino** — chinchila-coelho verde-água; transformação secreta pela fruta dourada
+
+## Créditos
+
+- **FSV Studio** — Um jogo de Fabrício
+- Música do menu: **chiphead64**
+- Pixel Adventure: **Pixel Frog**
+- Four Seasons Tileset: **Analog Studios**
+- Efeitos sonoros e trilhas das fases conforme os créditos dentro do jogo
+
+## Código-fonte
+
+O jogo é um HTML único (`lume-plataforma.html`, no ZIP de código-fonte da release),
+empacotado no Android via WebView e no Windows via Electron (arquivos em `pc/`).
