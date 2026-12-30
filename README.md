@@ -7,9 +7,11 @@ Um jogo de **Fabrício** — **FSV Studio**.
 
 ## O jogo
 
-- **30 fases** em 7 mundos + Extra (Caverna dos Ecos e Palco Musical), incluindo o Mundo 6 Fundo do Vulcão com trem das brasas, capa voadora e chefão final em duas formas, e o Mundo 7 Deserto Dourado com o chefão Escaravelho Rei
+- **66 fases** em 17 mundos: **Sonhos**, **Pesadelos**, **Doce**, **Aquário**, **Biblioteca**, **Circo**, **Natal** e **Espaço de Papelão**, mais os **Mundos 1 a 8** (Campo, Mar e Gelo, Planície, Estações, Céu Estrelado, Vulcão, Deserto Dourado e Fábrica de Relógios) e o **Extra** (Caverna dos Ecos e Palco Musical)
+- **A primeira fase de cada mundo já vem liberada**: escolha por onde começar, sem precisar destravar mundo por mundo
 - **Mapa por mundos**: escolha o mundo e depois a fase, em cards grandes com progresso, moedas, estrela, coroa e frutinha
-- **4 personagens jogáveis**: Buster (raposa de macacão), Tito (camaleão de boné e capa), Toby (lontra-texugo) e Reo (gato calico descalço)
+- **Plataformas novas em pixel art**, com visual próprio de cada mundo — nuvem, bolo, livro, coral, palco, pinheiro de neve, papelão, piano e muito mais — e trampolim novo
+- **4 personagens jogáveis**: Buster (raposa de macacão), Tito (camaleão de boné), Toby (lontra-texugo) e Reo (gato calico descalço)
 - Começa **pequeno e cresce** ao comer fruta, igual ao Mario
 - **Fruta dourada secreta** transforma o herói no **Pino**, que plana, nada melhor e come inimigos pequenos
 - Canos coloridos com **salinhas secretas** e cano preto super secreto
@@ -21,9 +23,9 @@ Um jogo de **Fabrício** — **FSV Studio**.
 
 Na página de **Releases**:
 
-- **Android**: `LumePlataforma-1.0.53.apk`
-- **Windows (instalador)**: `LumePlataforma-1.0.53-Setup.exe` — instala com atalho na área de trabalho e no menu Iniciar
-- **Windows (portátil)**: `LumePlataforma-1.0.53-PC.zip` — extraia e abra o `Lume.exe`
+- **Android**: `LumePlataforma-1.0.64.apk`
+- **Windows (instalador)**: `LumePlataforma-1.0.64-Setup.exe` — instala com atalho na área de trabalho e no menu Iniciar
+- **Código-fonte**: `LumePlataforma-1.0.64-fonte.zip`
 
 > O instalador não tem assinatura digital, então o Windows SmartScreen pode avisar na primeira abertura: clique em "Mais informações" e depois "Executar assim mesmo".
 
@@ -47,8 +49,8 @@ Tamanho, transparência e tema dos botões são ajustáveis nas Configurações.
 
 ## Personagens
 
-- **Buster** — raposinha laranja de lenço vermelho e macacão azul; ataque de rabada e capa amarela
-- **Tito** — camaleão azul de boné vermelho e capa amarela; linguada longa e estrela do boné
+- **Buster** — raposinha laranja de lenço vermelho e macacão azul; ataque de rabada
+- **Tito** — camaleão azul de boné vermelho; linguada longa e estrela do boné
 - **Toby** — lontra-texugo marrom de lenço laranja; redemoinho de água do cantil
 - **Reo** — gato calico de macacão verde-azulado e bolsa, descalço; ataque de arranhão e giro de garras
 - **Pino** — chinchila-coelho verde-água; transformação secreta pela fruta dourada
