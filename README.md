@@ -3,8 +3,6 @@
 Jogo de plataforma 2D estilo Super Mario World, com cores e arte próprias.
 Um jogo de **Fabrício** — **FSV Studio**.
 
-![Menu do jogo](https://raw.githubusercontent.com/fsv95/lume-a-lamparina-perdida/main/lume-pc-menu.png)
-
 ## O jogo
 
 - **66 fases** em 17 mundos: **Sonhos**, **Pesadelos**, **Doce**, **Aquário**, **Biblioteca**, **Circo**, **Natal** e **Espaço de Papelão**, mais os **Mundos 1 a 8** (Campo, Mar e Gelo, Planície, Estações, Céu Estrelado, Vulcão, Deserto Dourado e Fábrica de Relógios) e o **Extra** (Caverna dos Ecos e Palco Musical)
