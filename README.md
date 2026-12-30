@@ -3,9 +3,13 @@
 Jogo de plataforma 2D estilo Super Mario World, com cores e arte próprias.
 Um jogo de **Fabrício** — **FSV Studio**.
 
+![Menu do jogo](https://raw.githubusercontent.com/fsv95/lume-a-lamparina-perdida/main/lume-pc-menu.png)
+
 ## O jogo
 
-- **66 fases** em 17 mundos: **Sonhos**, **Pesadelos**, **Doce**, **Aquário**, **Biblioteca**, **Circo**, **Natal** e **Espaço de Papelão**, mais os **Mundos 1 a 8** (Campo, Mar e Gelo, Planície, Estações, Céu Estrelado, Vulcão, Deserto Dourado e Fábrica de Relógios) e o **Extra** (Caverna dos Ecos e Palco Musical)
+- **83 fases** em 22 mundos: **Sonhos**, **Pesadelos**, **Doce**, **Aquário**, **Biblioteca**, **Circo**, **Natal**, **Espaço de Papelão**, **Praia de Vidro**, **Floresta de Cogumelos**, **Farol** e **Chuva de Papel**, mais os **Mundos 1 a 8** (Campo, Mar e Gelo, Planície, Estações, Céu Estrelado, Vulcão, Deserto Dourado e Fábrica de Relógios) e o **Extra** (Caverna dos Ecos e Palco Musical)
+- **Dois chefões secretos**: o **Rei Frutinha** e o **Rei das Nuvens**, abertos juntando as frutinhas escondidas
+- **Inimigos em toda a fase**: nada de trecho vazio, cada mundo com os vilões do seu tema, incluindo voadores
 - **A primeira fase de cada mundo já vem liberada**: escolha por onde começar, sem precisar destravar mundo por mundo
 - **Mapa por mundos**: escolha o mundo e depois a fase, em cards grandes com progresso, moedas, estrela, coroa e frutinha
 - **Plataformas novas em pixel art**, com visual próprio de cada mundo — nuvem, bolo, livro, coral, palco, pinheiro de neve, papelão, piano e muito mais — e trampolim novo
@@ -21,9 +25,9 @@ Um jogo de **Fabrício** — **FSV Studio**.
 
 Na página de **Releases**:
 
-- **Android**: `LumePlataforma-1.0.64.apk`
-- **Windows (instalador)**: `LumePlataforma-1.0.64-Setup.exe` — instala com atalho na área de trabalho e no menu Iniciar
-- **Código-fonte**: `LumePlataforma-1.0.64-fonte.zip`
+- **Android**: `LumePlataforma-1.0.66.apk`
+- **Windows (instalador)**: `LumePlataforma-1.0.66-Setup.exe` — instala com atalho na área de trabalho e no menu Iniciar
+- **Código-fonte**: `LumePlataforma-1.0.66-fonte.zip`
 
 > O instalador não tem assinatura digital, então o Windows SmartScreen pode avisar na primeira abertura: clique em "Mais informações" e depois "Executar assim mesmo".
 
