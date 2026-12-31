@@ -7,27 +7,25 @@ Um jogo de **Fabrício** — **FSV Studio**.
 
 ## O jogo
 
-- **83 fases** em 22 mundos: **Sonhos**, **Pesadelos**, **Doce**, **Aquário**, **Biblioteca**, **Circo**, **Natal**, **Espaço de Papelão**, **Praia de Vidro**, **Floresta de Cogumelos**, **Farol** e **Chuva de Papel**, mais os **Mundos 1 a 8** (Campo, Mar e Gelo, Planície, Estações, Céu Estrelado, Vulcão, Deserto Dourado e Fábrica de Relógios) e o **Extra** (Caverna dos Ecos e Palco Musical)
-- **Dois chefões secretos**: o **Rei Frutinha** e o **Rei das Nuvens**, abertos juntando as frutinhas escondidas
-- **Inimigos em toda a fase**: nada de trecho vazio, cada mundo com os vilões do seu tema, incluindo voadores
-- **A primeira fase de cada mundo já vem liberada**: escolha por onde começar, sem precisar destravar mundo por mundo
-- **Mapa por mundos**: escolha o mundo e depois a fase, em cards grandes com progresso, moedas, estrela, coroa e frutinha
-- **Plataformas novas em pixel art**, com visual próprio de cada mundo — nuvem, bolo, livro, coral, palco, pinheiro de neve, papelão, piano e muito mais — e trampolim novo
+- **149 fases** em 26 mundos, 6 fases por mundo temático com **chefão em castelo do tema na 6ª fase**: **Sonhos** e **Pesadelos** primeiro, depois **Doce**, **Aquário**, **Biblioteca**, **Circo**, **Natal**, **Espaço de Papelão**, **Praia de Vidro**, **Floresta de Cogumelos**, **Farol**, **Chuva de Papel**, **Demônios**, **Fantasmas**, **Fantasia**, **Papelão e Giz de Cera**, **Campo**, **Gelo**, **Planície**, **Pomar**, **Céu Estrelado**, **Vulcão**, **Deserto**, **Relógios**, o **Extra** (Caverna dos Ecos, Palco Musical e Castelo do Guardião) e os secretos
+- **Mundo do Papelão e Giz de Cera**: canos, blocos, moedas, estrelas, checkpoint, bandeira, castelo e chão de folha de caderno desenhados com giz de cera
+- **Dois chefões secretos**: o **Rei Frutinha** (33 frutinhas) e o **Rei das Nuvens** (66 frutinhas)
+- **Tudo no tema do mundo**: canos, blocos, nuvens, trampolim, esteira, árvores e inimigos combinando com cada mundo; castelos sem portas nem janelas, um fundo só opaco
+- **Chuva de verdade** no Mundo da Chuva e **neve caindo** no Natal
+- **Seleção de mundos e fases** em cards grandes em ordem alfabética, sem cadeado, primeira fase de cada mundo liberada
+- **Menu e tela de carregamento** com fundo do castelo nas nuvens e botões de madeira em alta qualidade
+- **Canos no toque**: um toque no botão CANO entra e sai, com salinhas secretas maiores de 40 moedas
 - **4 personagens jogáveis**: Buster (raposa de macacão), Tito (camaleão de boné), Toby (lontra-texugo) e Reo (gato calico descalço)
-- Começa **pequeno e cresce** ao comer fruta, igual ao Mario
-- **Fruta dourada secreta** transforma o herói no **Pino**, que plana, nada melhor e come inimigos pequenos
-- Canos coloridos com **salinhas secretas** e cano preto super secreto
-- Itens para **pegar e tacar nos vilões**: casco, bomba, pedra e estrela bumerangue
-- Chefões com barra de vida, clima mudando na fase (chuva, vento, entardecer) e fundos dinâmicos
-- Frutinha azul escondida em cada fase, checkpoint de lamparina e progresso salvo
+- Começa **pequeno e cresce** ao comer fruta; **fruta dourada secreta** transforma no **Pino**
+- Grade escalável nos castelos, itens para tacar nos vilões perto dos chefões, frutinha escondida em cada fase e progresso salvo
 
 ## Como baixar
 
 Na página de **Releases**:
 
-- **Android**: `LumePlataforma-1.0.66.apk`
-- **Windows (instalador)**: `LumePlataforma-1.0.66-Setup.exe` — instala com atalho na área de trabalho e no menu Iniciar
-- **Código-fonte**: `LumePlataforma-1.0.66-fonte.zip`
+- **Android**: `LumePlataforma-1.0.72.apk`
+- **Windows (instalador)**: `LumePlataforma-1.0.72-Setup.exe` — instala com atalho na área de trabalho e no menu Iniciar
+- **Código-fonte**: `LumePlataforma-1.0.72-fonte.zip`
 
 > O instalador não tem assinatura digital, então o Windows SmartScreen pode avisar na primeira abertura: clique em "Mais informações" e depois "Executar assim mesmo".
 
@@ -61,10 +59,8 @@ Tamanho, transparência e tema dos botões são ajustáveis nas Configurações.
 
 - **FSV Studio** — Um jogo de Fabrício
 - Música do menu: **"Epic Dramatic Adventure"**
-- **"Pixel Drift"** — Pecan Pie
-- **"Bit Shift"** — Kevin MacLeod
 - **"Threshold"** — Michael Grubb
-- Músicas das fases: **PC-98 VN BGM Pack**
+- Músicas dos mundos: trilhas originais compostas para o jogo
 - Pixel Adventure: **Pixel Frog**
 - Four Seasons Tileset: **Analog Studios**
 - Efeitos sonoros e trilhas das fases conforme os créditos dentro do jogo
