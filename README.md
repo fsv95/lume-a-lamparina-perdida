@@ -7,15 +7,16 @@ Um jogo de **Fabrício** — **FSV Studio**.
 
 ## O jogo
 
-- **149 fases** em 26 mundos, 6 fases por mundo temático com **chefão em castelo do tema na 6ª fase**: **Sonhos** e **Pesadelos** primeiro, depois **Doce**, **Aquário**, **Biblioteca**, **Circo**, **Natal**, **Espaço de Papelão**, **Praia de Vidro**, **Floresta de Cogumelos**, **Farol**, **Chuva de Papel**, **Demônios**, **Fantasmas**, **Fantasia**, **Papelão e Giz de Cera**, **Campo**, **Gelo**, **Planície**, **Pomar**, **Céu Estrelado**, **Vulcão**, **Deserto**, **Relógios**, o **Extra** (Caverna dos Ecos, Palco Musical e Castelo do Guardião) e os secretos
-- **Mundo do Papelão e Giz de Cera**: canos, blocos, moedas, estrelas, checkpoint, bandeira, castelo e chão de folha de caderno desenhados com giz de cera
+- **245 fases** em 42 mundos, 6 fases por mundo temático com **chefão em castelo do tema na 6ª fase**: **Sonhos** e **Pesadelos** primeiro, depois **Doce**, **Aquário**, **Biblioteca**, **Circo**, **Natal**, **Espaço de Papelão**, **Praia de Vidro**, **Floresta de Cogumelos**, **Farol**, **Chuva de Papel**, **Demônios**, **Fantasmas**, **Fantasia**, **Papelão e Giz de Cera**, **Campo**, **Gelo**, **Planície**, **Pomar**, **Céu Estrelado**, **Vulcão**, **Deserto**, **Relógios**, o **Extra** (Caverna dos Ecos, Palco Musical e Castelo do Guardião) e os secretos
+- **Mundo de Giz**: 17 mundos de papelão e giz de cera (Sonhos, Pesadelos, Natal, Fantasmas, Doce, Circo, Aquário, Espaço, Biblioteca, Demônios, Praia, Cogumelos, Fantasia, Farol, Chuva, Relógios e Papelão) — canos, blocos, moedas, estrelas, checkpoint, bandeira, castelo e chão de folha de caderno desenhados com giz
+- **Menu de mundos organizado**: dois cards grandes, **MUNDO NORMAL** (25 mundos) e **MUNDO DE GIZ** (17 mundos)
 - **Dois chefões secretos**: o **Rei Frutinha** (33 frutinhas) e o **Rei das Nuvens** (66 frutinhas)
 - **Tudo no tema do mundo**: canos, blocos, nuvens, trampolim, esteira, árvores e inimigos combinando com cada mundo; castelos sem portas nem janelas, um fundo só opaco
 - **Chuva de verdade** no Mundo da Chuva e **neve caindo** no Natal
 - **Seleção de mundos e fases** em cards grandes em ordem alfabética, sem cadeado, primeira fase de cada mundo liberada
 - **Menu e tela de carregamento** com fundo do castelo nas nuvens e botões de madeira em alta qualidade
 - **Canos no toque**: um toque no botão CANO entra e sai, com salinhas secretas maiores de 40 moedas
-- **4 personagens jogáveis**: Buster (raposa de macacão), Tito (camaleão de boné), Toby (lontra-texugo) e Reo (gato calico descalço)
+- **5 personagens jogáveis**: Buster (raposa de macacão), Tito (camaleão de boné), Toby (lontra-texugo), Reo (gato calico descalço) e **Caio** (menino de papelão e giz de cera)
 - Começa **pequeno e cresce** ao comer fruta; **fruta dourada secreta** transforma no **Pino**
 - Grade escalável nos castelos, itens para tacar nos vilões perto dos chefões, frutinha escondida em cada fase e progresso salvo
 
@@ -23,9 +24,9 @@ Um jogo de **Fabrício** — **FSV Studio**.
 
 Na página de **Releases**:
 
-- **Android**: `LumePlataforma-1.0.72.apk`
-- **Windows (instalador)**: `LumePlataforma-1.0.72-Setup.exe` — instala com atalho na área de trabalho e no menu Iniciar
-- **Código-fonte**: `LumePlataforma-1.0.72-fonte.zip`
+- **Android**: `LumePlataforma-1.0.75.apk`
+- **Windows (instalador)**: `LumePlataforma-1.0.75-Setup.exe` — instala com atalho na área de trabalho e no menu Iniciar
+- **Código-fonte**: `LumePlataforma-1.0.75-fonte.zip`
 
 > O instalador não tem assinatura digital, então o Windows SmartScreen pode avisar na primeira abertura: clique em "Mais informações" e depois "Executar assim mesmo".
 
@@ -53,6 +54,7 @@ Tamanho, transparência e tema dos botões são ajustáveis nas Configurações.
 - **Tito** — camaleão azul de boné vermelho; linguada longa e estrela do boné
 - **Toby** — lontra-texugo marrom de lenço laranja; redemoinho de água do cantil
 - **Reo** — gato calico de macacão verde-azulado e bolsa, descalço; ataque de arranhão e giro de garras
+- **Caio** — menino de papelão e giz de cera, chapéu de caixa e giz vermelho na mão
 - **Pino** — chinchila-coelho verde-água; transformação secreta pela fruta dourada
 
 ## Créditos
