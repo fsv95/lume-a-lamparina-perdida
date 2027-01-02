@@ -24,9 +24,9 @@ Um jogo de **Fabrício** — **FSV Studio**.
 
 Na página de **Releases**:
 
-- **Android**: `LumePlataforma-1.0.78.apk`
-- **Windows (instalador)**: `LumePlataforma-1.0.78-Setup.exe` — instala com atalho na área de trabalho e no menu Iniciar
-- **Código-fonte**: `LumePlataforma-1.0.78-fonte.zip`
+- **Android**: `LumePlataforma-1.0.80.apk`
+- **Windows (instalador)**: `LumePlataforma-1.0.80-Setup.exe` — instala com atalho na área de trabalho e no menu Iniciar
+- **Código-fonte**: `LumePlataforma-1.0.80-fonte.zip`
 
 > O instalador não tem assinatura digital, então o Windows SmartScreen pode avisar na primeira abertura: clique em "Mais informações" e depois "Executar assim mesmo".
 
