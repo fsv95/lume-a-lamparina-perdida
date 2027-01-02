@@ -7,7 +7,7 @@ Um jogo de **Fabrício** — **FSV Studio**.
 
 ## O jogo
 
-- **292 fases** em 49 mundos, 6 fases por mundo temático com **chefão em castelo do tema na 6ª fase**: **Sonhos** e **Pesadelos** primeiro, depois **Doce**, **Aquário**, **Biblioteca**, **Circo**, **Natal**, **Espaço de Papelão**, **Praia de Vidro**, **Floresta de Cogumelos**, **Farol**, **Chuva de Papel**, **Demônios**, **Fantasmas**, **Fantasia**, **Papelão e Giz de Cera**, **Campo**, **Gelo**, **Planície**, **Pomar**, **Céu Estrelado**, **Vulcão**, **Deserto**, **Relógios**, o **Extra** (Caverna dos Ecos, Palco Musical e Castelo do Guardião) e os secretos
+- **292 fases** em 48 mundos, 6 fases por mundo temático com **chefão em castelo do tema na 6ª fase**: **Sonhos** e **Pesadelos** primeiro, depois **Doce**, **Aquário**, **Biblioteca**, **Circo**, **Natal**, **Espaço de Papelão**, **Praia de Vidro**, **Floresta de Cogumelos**, **Farol**, **Chuva de Papel**, **Demônios**, **Fantasmas**, **Fantasia**, **Papelão e Giz de Cera**, **Campo**, **Gelo**, **Planície**, **Pomar**, **Céu Estrelado**, **Vulcão**, **Deserto**, **Relógios**, o **Extra** (Caverna dos Ecos, Palco Musical e Castelo do Guardião) e os secretos
 - **Mundo de Giz**: 24 mundos de papelão e giz de cera (Sonhos, Pesadelos, Natal, Fantasmas, Doce, Circo, Aquário, Espaço, Biblioteca, Demônios, Praia, Cogumelos, Fantasia, Farol, Chuva, Relógios e Papelão) — canos, blocos, moedas, estrelas, checkpoint, bandeira, castelo e chão de folha de caderno desenhados com giz
 - **Menu de mundos organizado**: dois cards grandes, **MUNDO NORMAL** (25 mundos) e **MUNDO DE GIZ** (24 mundos)
 - **Dois chefões secretos**: o **Rei Frutinha** (33 frutinhas) e o **Rei das Nuvens** (66 frutinhas)
